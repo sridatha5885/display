@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Display Date</title>
+</head>
+<body>
+
+    <h3>Display Date using onclick()</h3>
+
+    <button onclick="displayDate()">Display Date</button>
+    <input type="text" id="dateBox" placeholder="Date will appear here">
+
+    <script>
+        function displayDate() {
+            var today = new Date();
+            document.getElementById("dateBox").value = today.toLocaleDateString();
+        }
+    </script>
+
+</body>
+</html>
